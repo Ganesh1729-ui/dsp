@@ -1,0 +1,49 @@
+```
+# Dependencies
+backend/venv/
+backend/__pycache__/
+.mypy_cache/
+.pytest_cache/
+frontend/node_modules/
+
+# Build artifacts
+backend/dist/
+backend/build/
+frontend/dist/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+.venv/
+```
